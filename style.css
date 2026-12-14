@@ -1,0 +1,342 @@
+/*============================================ universal styles ============================================*/
+head{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+p{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+}
+/*============================================ Header ============================================*/
+#header{
+    height: 30px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+}
+
+#header h1{
+    color: #000;
+    margin: 0;
+    text-align: center;
+    font-size: 50px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+
+/*============================================ Menu ============================================*/
+#menu{
+    height: 60px;
+    background-color:lightgrey;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    padding: 0 25px;
+    width: auto;
+    box-sizing: border-box;
+}
+
+#menu ul{
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+#menu ul li{
+    margin-right: 40px;
+}
+
+#menu a{
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+   
+/*============================================ Main ============================================*/
+#main {
+    min-height: auto;
+    position: relative;
+}
+#main img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+#main{
+    position: relative;
+}
+
+.picture-text{
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    text-align: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.main-text{
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: gold;
+    text-align: center;
+    font-size: 48px;
+    font-weight: bold;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.picture2-text{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    font-size: 24px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.picture3-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: gold;
+    color: black;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.picture3-text:hover{
+    background-color: black;
+    color: gold;
+}
+
+
+/*============================================ Footer ============================================*/
+#footer{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 20px;
+    backgroup-color: #f4f4f4;
+    margin-top: 0;
+}
+
+#footer img{
+    width: 24%;
+    height:140px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin: 0;
+    -moz-transition: -moz-transform 0.5s ease-in;
+    -webkit-transition: -webkit-transform 0.5s ease-in;
+    -o-transition: -o-transformation 0.5s ease-in;
+}
+
+#footer img:hover{
+    -moz-transition:scale(1.5);
+    -webkit-transform:scale(1.5);
+    -o-transform:scale(1.5);
+}
+
+/*============================================ main-footer ============================================*/
+
+/* Main vehicle section */
+#gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.vehicle-card{
+    background-color: white;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+#gallery img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    -moz-transition: -moz-transform 0.5s ease-in;
+	-webkit-transition: -webkit-transform 0.5s ease-in;
+	-o-transition: -o-transform 0.5s ease-in;
+}
+
+.vehicle-card h3{
+    margin: 12px 0 6px;
+    font-size: 18px;
+}
+
+.vehicle-price{
+    margin: 0;
+    color: #b8860b;
+    font-weight: bold;
+}
+
+#gallery img:hover{
+    -moz-transform: scale(2);
+	-webkit-transform: scale(2);
+	-o-transform: scale(2);
+}
+
+
+
+
+/*============================================ Contact page ============================================*/
+
+/* CONTACT PAGE */
+
+#contact-container{
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    padding: 40px;
+    box-sizing: border-box;
+    align-items: stretch;
+}
+
+/* LEFT SIDE */
+
+#contact-left{
+    width: 50%;
+    background-color: black;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+#contact h1,
+#contact-details h1{
+    font-family: 'Courier New', Courier, monospace;
+    color: gold;
+}
+
+#contact p,
+#contact-details p{
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+#contact{
+    padding-bottom: 30px;
+}
+
+#contact-details{
+    padding-top: 20px;
+}
+
+/* RIGHT SIDE - FORM */
+
+#contact-form{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+}
+
+#contact-form input,
+#contact-form textarea{
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+#contact-form textarea{
+    height: 150px;
+    resize: vertical;
+}
+
+#contact-form button{
+    background-color: gold;
+    color: black;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*================================ ABOUT US =================================*/
+
+#about{
+    padding: 40px;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+#about h1{
+    text-align: center;
+    color: black;
+    font-size: 36px;
+}
+
+#about h2{
+    color: #b8860b;
+    margin-top: 30px;
+}
+
+#about p{
+    color: #444;
+    font-size: 16px;
+}
+
+#about ul{
+    line-height: 2;
+    color: #444;
+}
+
+#about a{
+    display: inline-block;
+    background-color: gold;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+#about a:hover{
+    background-color: black;
+    color: gold;
+}
